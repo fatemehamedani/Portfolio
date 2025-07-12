@@ -26,6 +26,9 @@ export default {
       darkGrey: "#3f4441",
     },
     extend: {
+      animation: {
+        "spin-slow": "spin 15s linear infinite",
+      },
       boxShadow: {
         cyanShadow: "0px 0px 20px 0px rgba(94, 206, 220, 0.5)",
       },
