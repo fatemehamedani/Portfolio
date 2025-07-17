@@ -5,7 +5,7 @@ import ExperienceTopLeft from "./ExperienceTopLeft";
 
 const ExperienceTop = () => {
   return (
-    <div>
+    <div className="flex lg:flex-row sm:flex-col gap-4 items-center justify-center">
       <ExperienceTopLeft />
       <ExperienceTopMiddle />
       <ExperienceTopRight />
