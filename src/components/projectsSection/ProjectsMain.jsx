@@ -1,6 +1,6 @@
 import React from "react";
-import ProjectText from "./ProjectsText";
 import SingleProject from "./SingleProject";
+import ProjectsText from "./ProjectsText";
 
 const projects = [
   {
@@ -14,7 +14,7 @@ const projects = [
     name: "project 2",
     year: "2025",
     align: "left",
-    image: "../../public/images/website-img-2.jpg",
+    image: "../../public/images/website-img-2.webp",
     link: "#",
   },
   {
@@ -33,19 +33,19 @@ const projects = [
   },
 ];
 
-const ProjectMain = () => {
+const ProjectsMain = () => {
   return (
-    <div>
-      <ProjectText />
-      <div>
-        {projects.map((project, index) => {
+    <div id="projects" className="max-w-[1200px] ma-auto px-4 ">
+      <ProjectsText />
+      <div className="flex- flex-col gap-20 max-w-[900px] mx-auto mt-12 ">
+        {projects.map((item, index) => {
           return (
             <SingleProject
               key={index}
-              name={project.name}
-              year={project.year}
-              align={project.align}
-              image={project.image}
+              name={item.name}
+              year={item.year}
+              align={item.align}
+              image={item.image}
             />
           );
         })}
@@ -54,4 +54,4 @@ const ProjectMain = () => {
   );
 };
 
-export default ProjectMain;
+export default ProjectsMain;
