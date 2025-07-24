@@ -1,4 +1,6 @@
 import React from "react";
+import ContactInfo from "./ContactInfo";
+import ContactSocial from "./ContactSocial";
 
 const ContactMeRight = () => {
   return (
@@ -8,6 +10,8 @@ const ContactMeRight = () => {
         alt="email image"
         className="max-w-[300px]"
       />
+      <ContactInfo />
+      <ContactSocial />
     </div>
   );
 };
